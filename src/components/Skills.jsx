@@ -9,7 +9,8 @@ import {
   SiRedux,
   SiGit,
   SiFigma,
-  SiReactquery
+  SiReactquery,
+  SiNextdotjs
 } from 'react-icons/si';
 import { FaCss3 } from 'react-icons/fa';
 import { TbApi } from 'react-icons/tb';
@@ -19,6 +20,7 @@ import { useLang } from '../context/LangContext.jsx';
 import { skillsList } from '../i18n.js';
 
 const iconMap = {
+  Next: { icon: SiNextdotjs, color:'currentColor' },
   React: { icon: SiReact, color: '#61DAFB' },
   JavaScript: { icon: SiJavascript, color: '#F7DF1E' },
   TypeScript: { icon: SiTypescript, color: '#3178C6' },

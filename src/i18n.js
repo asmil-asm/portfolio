@@ -2,6 +2,7 @@
 import image2 from "./assets/hotels.png";
 import image3 from "./assets/website-university.png";
 import image4 from "./assets/Dashboard.png";
+import image5 from "./assets/E-commerce.png"
 export const translations = {
   en: {
     nav: { home: 'Home', about: 'About', skills: 'Skills', projects: 'Projects', contact: 'Contact', cv: 'Download CV' },
@@ -51,6 +52,14 @@ export const translations = {
       img: image4 ,
       github:'https://github.com/asmil-asm/University-Management-System-Admin-Dashboard.git'
     },
+    {
+  "name": "Techno - Tech E-Commerce Store",
+  "desc": "Responsive dark-themed e-commerce storefront featuring multi-criteria product filtering, dynamic search, shopping cart with automated shipping rules, guest-to-user wishlist merging, checkout, and order history tracking with protected routes.",
+  "tags": ["Next.js", "TypeScript", "Tailwind CSS", "Context API"],
+  "link": "https://techno-vjrq.onrender.com",
+  "img": image5,
+  "github": "https://github.com/asmil-asm/portfolio.git"
+},
         ],
     },
     contact: {
@@ -116,7 +125,16 @@ export const translations = {
          github:'https://github.com/asmil-asm/University-Management-System-Admin-Dashboard.git'
 
 
-    }
+    },
+     {
+  "name": "Techno - متجر إلكتروني للمنتجات التقنية",
+  "desc": "متجر إلكتروني متجاوب بتصميم داكن يدعم البحث والترتيب والتصفية المتعددة للمنتجات، وسلة مشتريات بقواعد شحن تلقائية، وقائمة مفضلة، وإتمام الطلبات، ومتابعة سجل الطلبات مع نظام مصادقة وحماية للمسارات.",
+  "tags": ["Next.js", "TypeScript", "Tailwind CSS", "Context API"],
+  "link": "https://techno-vjrq.onrender.com",
+  "img": image5,
+  "github": "https://github.com/asmil-asm/portfolio.git"
+},
+    
   ],
     },
     contact: {
@@ -135,6 +153,7 @@ export const translations = {
 };
 
 export const skillsList = [
+    {name:"Next",level:85},
   { name: 'React', level: 95 },
   { name: 'JavaScript', level: 92 },
   { name: 'TypeScript', level: 92 },
