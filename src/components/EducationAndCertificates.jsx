@@ -34,7 +34,7 @@ const EducationAndCertificates = () => {
           id: 3,
           title: "C++ Programming Fundamentals",
           issuer: "New Horizons Training Center",
-          date: "2026/12/15",
+          date: "2023/11/21",
           image: image3 
     }
   ];
