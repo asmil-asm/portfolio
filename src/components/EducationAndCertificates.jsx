@@ -1,6 +1,7 @@
 import {useState} from 'react';
 import image1 from "../assets/intership.png";
 import image2 from "../assets/TOT.png";
+import image3 from "../assets/C++.jpeg";
 
 const EducationAndCertificates = () => {
   const [selectedImage, setSelectedImage] = useState(null);
@@ -23,11 +24,18 @@ const EducationAndCertificates = () => {
       image: image1 
     },
     {
-      id: 2,
-      title: "Training Of Trainers (TOT)",
-      issuer: "Sham Academy for Training and Qualification",
-      date: "2026/09/29",
-      image: image2 
+          id: 2,
+          title: "Training Of Trainers (TOT)",
+          issuer: "Sham Academy for Training and Qualification",
+          date: "2026/09/29",
+          image: image2 
+    },
+    {
+          id: 3,
+          title: "C++ Programming Fundamentals",
+          issuer: "New Horizons Training Center",
+          date: "2026/12/15",
+          image: image3 
     }
   ];
 
